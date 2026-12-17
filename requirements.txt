@@ -5,3 +5,5 @@ streamlit
 openai
 pytest
 jupyter
+truststore
+kagglehub[pandas-datasets]

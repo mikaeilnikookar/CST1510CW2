@@ -9,6 +9,12 @@ from pathlib import Path
 import pandas as pd
 import requests
 
+try:                                    # Windows: fixes SSLError CERTIFICATE_VERIFY_FAILED
+    import truststore
+    truststore.inject_into_ssl()
+except ImportError:
+    pass
+
 # ---- Settings: the only part you change for your own data ------------------
 
 URL = "https://earthquake.usgs.gov/fdsnws/event/1/query"

@@ -16,3 +16,6 @@ practice_pkg/
 .env
 *.env
 .streamlit/secrets.toml
+
+# files the Week 11 lab writes when it runs
+practice/

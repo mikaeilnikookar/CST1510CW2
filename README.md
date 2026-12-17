@@ -36,13 +36,13 @@ python -m pip install -r requirements.txt
 
 The AI features are optional. To use them, set an `AI_API_KEY` environment variable or put it in `.streamlit/secrets.toml`. That file is listed in `.gitignore` and must never be committed.
 
-> **SSL error with `requests` on Windows?** Antivirus HTTPS scanning (for example Avast) can cause `CERTIFICATE_VERIFY_FAILED`. Run `python -m pip install truststore` and add `import truststore; truststore.inject_into_ssl()` at the top of the notebook.
+> **SSL error with `requests` on Windows?** Antivirus HTTPS scanning (for example Avast) can cause `CERTIFICATE_VERIFY_FAILED`. The notebooks and `fetch_data.py` scripts already include the fix: just run `python -m pip install -r requirements.txt` (it installs `truststore`).
 
 ## Tests
 
 ```bash
 cd "Week 12/03 - Testing Your App"
-python -m pytest examples -v
+python -m pytest examples/01_pytest_basics.py examples/02_testing_without_the_real_network.py examples/03_tmp_path_and_a_fake_client.py -v
 ```
 
 The Week 12 Topic 3 notebook also contains my own tests: `status_of` boundaries, a mocked AI client and `parse_line` edge cases.
