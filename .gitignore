@@ -1,0 +1,18 @@
+# Python / Jupyter
+.ipynb_checkpoints/
+__pycache__/
+.pytest_cache/
+
+# databases and user files the notebooks create
+*.db
+users.txt
+demo.txt
+challenge_users.txt
+raw_data.csv
+requirements_example.txt
+practice_pkg/
+
+# secrets - never commit
+.env
+*.env
+.streamlit/secrets.toml
